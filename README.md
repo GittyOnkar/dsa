@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/GittyOnkar/dsa/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/GittyOnkar/dsa/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/GittyOnkar/dsa/tree/master/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/GittyOnkar/dsa/tree/master/0088-merge-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/GittyOnkar/dsa/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/GittyOnkar/dsa/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/GittyOnkar/dsa/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0088-merge-sorted-array](https://github.com/GittyOnkar/dsa/tree/master/0088-merge-sorted-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/GittyOnkar/dsa/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/GittyOnkar/dsa/tree/master/0088-merge-sorted-array) |
 ## Linked List
 |  |
 | ------- |
