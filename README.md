@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/GittyOnkar/dsa/tree/master/0012-integer-to-roman) |
 | [0066-plus-one](https://github.com/GittyOnkar/dsa/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/GittyOnkar/dsa/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/GittyOnkar/dsa/tree/master/0069-sqrtx) |
 ## Greedy
 |  |
 | ------- |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/GittyOnkar/dsa/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/GittyOnkar/dsa/tree/master/0069-sqrtx) |
 ## Bit Manipulation
 |  |
 | ------- |
