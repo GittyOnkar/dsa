@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/GittyOnkar/dsa/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/GittyOnkar/dsa/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/GittyOnkar/dsa/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/GittyOnkar/dsa/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/GittyOnkar/dsa/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/GittyOnkar/dsa/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/GittyOnkar/dsa/tree/master/0136-single-number) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/GittyOnkar/dsa/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/GittyOnkar/dsa/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/GittyOnkar/dsa/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/GittyOnkar/dsa/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/GittyOnkar/dsa/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/GittyOnkar/dsa/tree/master/0125-valid-palindrome) |
 ## Dynamic Programming
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/GittyOnkar/dsa/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/GittyOnkar/dsa/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/GittyOnkar/dsa/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/GittyOnkar/dsa/tree/master/0070-climbing-stairs) |
 ## Math
 |  |
@@ -115,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/GittyOnkar/dsa/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/GittyOnkar/dsa/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/GittyOnkar/dsa/tree/master/0094-binary-tree-inorder-traversal) |
 ## Tree
 |  |
@@ -136,4 +140,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/GittyOnkar/dsa/tree/master/0022-generate-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/GittyOnkar/dsa/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
