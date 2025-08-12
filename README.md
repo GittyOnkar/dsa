@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/GittyOnkar/dsa/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/GittyOnkar/dsa/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/GittyOnkar/dsa/tree/master/0118-pascals-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/GittyOnkar/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/GittyOnkar/dsa/tree/master/0136-single-number) |
 ## Hash Table
 |  |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/GittyOnkar/dsa/tree/master/0070-climbing-stairs) |
 | [0097-interleaving-string](https://github.com/GittyOnkar/dsa/tree/master/0097-interleaving-string) |
 | [0118-pascals-triangle](https://github.com/GittyOnkar/dsa/tree/master/0118-pascals-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/GittyOnkar/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Math
 |  |
 | ------- |
