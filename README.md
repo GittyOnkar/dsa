@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GittyOnkar/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/GittyOnkar/dsa/tree/master/0136-single-number) |
 | [0349-intersection-of-two-arrays](https://github.com/GittyOnkar/dsa/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/GittyOnkar/dsa/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0624-maximum-distance-in-arrays](https://github.com/GittyOnkar/dsa/tree/master/0624-maximum-distance-in-arrays) |
 | [2331-intersection-of-multiple-arrays](https://github.com/GittyOnkar/dsa/tree/master/2331-intersection-of-multiple-arrays) |
 ## Hash Table
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/GittyOnkar/dsa/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/GittyOnkar/dsa/tree/master/0013-roman-to-integer) |
 | [0349-intersection-of-two-arrays](https://github.com/GittyOnkar/dsa/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/GittyOnkar/dsa/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2331-intersection-of-multiple-arrays](https://github.com/GittyOnkar/dsa/tree/master/2331-intersection-of-multiple-arrays) |
 ## String
 |  |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/GittyOnkar/dsa/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/GittyOnkar/dsa/tree/master/0125-valid-palindrome) |
 | [0349-intersection-of-two-arrays](https://github.com/GittyOnkar/dsa/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/GittyOnkar/dsa/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -103,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/GittyOnkar/dsa/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/GittyOnkar/dsa/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/GittyOnkar/dsa/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/GittyOnkar/dsa/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2331-intersection-of-multiple-arrays](https://github.com/GittyOnkar/dsa/tree/master/2331-intersection-of-multiple-arrays) |
 ## Linked List
 |  |
@@ -123,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/GittyOnkar/dsa/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/GittyOnkar/dsa/tree/master/0069-sqrtx) |
 | [0349-intersection-of-two-arrays](https://github.com/GittyOnkar/dsa/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/GittyOnkar/dsa/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
