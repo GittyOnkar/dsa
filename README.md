@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/GittyOnkar/dsa/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GittyOnkar/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/GittyOnkar/dsa/tree/master/0136-single-number) |
+| [0349-intersection-of-two-arrays](https://github.com/GittyOnkar/dsa/tree/master/0349-intersection-of-two-arrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/GittyOnkar/dsa/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/GittyOnkar/dsa/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/GittyOnkar/dsa/tree/master/0013-roman-to-integer) |
+| [0349-intersection-of-two-arrays](https://github.com/GittyOnkar/dsa/tree/master/0349-intersection-of-two-arrays) |
 ## String
 |  |
 | ------- |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/GittyOnkar/dsa/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/GittyOnkar/dsa/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/GittyOnkar/dsa/tree/master/0125-valid-palindrome) |
+| [0349-intersection-of-two-arrays](https://github.com/GittyOnkar/dsa/tree/master/0349-intersection-of-two-arrays) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -95,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/GittyOnkar/dsa/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/GittyOnkar/dsa/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/GittyOnkar/dsa/tree/master/0088-merge-sorted-array) |
+| [0349-intersection-of-two-arrays](https://github.com/GittyOnkar/dsa/tree/master/0349-intersection-of-two-arrays) |
 ## Linked List
 |  |
 | ------- |
@@ -113,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/GittyOnkar/dsa/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/GittyOnkar/dsa/tree/master/0069-sqrtx) |
+| [0349-intersection-of-two-arrays](https://github.com/GittyOnkar/dsa/tree/master/0349-intersection-of-two-arrays) |
 ## Bit Manipulation
 |  |
 | ------- |
