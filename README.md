@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/GittyOnkar/dsa/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/GittyOnkar/dsa/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/GittyOnkar/dsa/tree/master/0042-trapping-rain-water) |
+| [0048-rotate-image](https://github.com/GittyOnkar/dsa/tree/master/0048-rotate-image) |
 | [0057-insert-interval](https://github.com/GittyOnkar/dsa/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/GittyOnkar/dsa/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/GittyOnkar/dsa/tree/master/0088-merge-sorted-array) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/GittyOnkar/dsa/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/GittyOnkar/dsa/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/GittyOnkar/dsa/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/GittyOnkar/dsa/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/GittyOnkar/dsa/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/GittyOnkar/dsa/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/GittyOnkar/dsa/tree/master/0069-sqrtx) |
@@ -156,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/GittyOnkar/dsa/tree/master/0042-trapping-rain-water) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/GittyOnkar/dsa/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
